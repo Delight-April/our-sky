@@ -128,14 +128,20 @@ async function download(){
   await item('downloaded',true)
   show('unlock');log('下载完成 · 已校验全部密文')
 }
+const directLink=new URL(ROOT+'install/?open=1',location.origin)
+el('direct').onclick=()=>location.replace(directLink.href)
 async function setup(){
   if(!isSecureContext||!navigator.serviceWorker||!crypto.subtle){
-    log('请用 Safari 从安全的 HTTPS 地址打开。');return
+    log('请复制网址到手机的 Chrome 或 Safari 浏览器打开，内置浏览器可能不支持离线功能。');return
   }
   const sw=navigator.serviceWorker
   const standalone=navigator.standalone||matchMedia('(display-mode: standalone)').matches
-  if(!standalone){
-    show('onboard');log('把星空放在主屏幕上')
+  const android=/Android|HarmonyOS|OpenHarmony/i.test(navigator.userAgent)
+  const direct=new URLSearchParams(location.search).get('open')==='1'
+  if(!standalone&&!android&&!direct){
+    const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
+    el('apple').hidden=!apple
+    show('onboard');log(apple?'把星空放在主屏幕上':'一份等你打开的礼物')
     if(sw.controller&&navigator.onLine)sw.register(ROOT+'sw.js',{scope:ROOT,updateViaCache:'none'}).catch(()=>{})
     return
   }

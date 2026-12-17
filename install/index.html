@@ -11,7 +11,7 @@
 <link rel="apple-touch-icon" href="/our-sky/app-180.png">
 <link rel="manifest" href="/our-sky/manifest.webmanifest">
 <link rel="stylesheet" href="/our-sky/install.css">
-<script defer src="/our-sky/install.js"></script>
+<script defer src="/our-sky/install.js?entry=direct1"></script>
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'; connect-src 'self'; frame-src 'none'">
 <title>我们的星空</title>
@@ -21,9 +21,9 @@
 <img src="/our-sky/app-180.png" width="84" height="84" alt="">
 <h1>我们的星空</h1>
 <p id="message" role="status">正在打开…</p>
-<section id="onboard" hidden>
+<section id="onboard" hidden><button id="direct" type="button">直接在浏览器打开</button><div id="apple">
 <p>点 Safari 的分享按钮，选择「添加到主屏幕」。如果出现「作为网页 App 打开」，请开启它。</p>
-<p>添加后，保持联网，点桌面上的「我们的星空」图标。</p>
+<p>添加后，保持联网，点桌面上的「我们的星空」图标。</p></div>
 </section>
 <section id="transfer" hidden>
 <progress id="progress" max="100" value="0"></progress>
