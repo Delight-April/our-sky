@@ -3,21 +3,23 @@
   "name": "我们的星空",
   "short_name": "我们的星空",
   "lang": "zh-CN",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/our-sky/",
+  "scope": "/our-sky/",
   "display": "standalone",
-  "background_color": "#171632",
-  "theme_color": "#171632",
+  "background_color": "#0B102B",
+  "theme_color": "#0B102B",
   "icons": [
     {
-      "src": "./star-192.png",
+      "src": "/our-sky/app-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     },
     {
-      "src": "./star-512.png",
+      "src": "/our-sky/app-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }

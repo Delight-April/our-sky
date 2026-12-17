@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;background:#0b102b;color:#fff4e8;font:17px/1.7 -apple-system,system-ui,sans-serif}
+body{margin:0;min-height:100svh;display:flex;padding:calc(env(safe-area-inset-top) + 20px) 24px calc(env(safe-area-inset-bottom) + 30px)}
+main{width:min(100%,380px);margin:auto;text-align:center}
+img{image-rendering:pixelated}
+h1{font-size:27px;letter-spacing:.15em;margin:0 0 20px}
+p{margin:12px 0} #message{color:#ffe5a4}
+#onboard p{font-size:16px;text-align:left}
+small{font-size:14px;color:#c9c4e6;display:block;text-align:left}
+progress{accent-color:#f5c9dd;width:100%}
+button,input{font:inherit}button{margin:22px auto 0;background:#ffe5b5;color:#251b3e;border:0;border-radius:6px;box-shadow:0 4px #af786e;min-height:48px;padding:10px 28px}
+button:disabled{opacity:.65}
+input[type=password]{width:100%;border-radius:6px;padding:11px;margin-top:10px;color:#fff4e8;background:#161b39;border:1px solid #9382c5}
+.save{display:flex;align-items:center;gap:10px;min-height:54px;text-align:left;font-size:16px}
+input[type=checkbox]{width:21px;height:21px;accent-color:#f5c9dd}
